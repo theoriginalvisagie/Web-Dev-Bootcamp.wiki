@@ -22,8 +22,11 @@ every computer. The IP address is essentially like the address of your mailbox. 
 computer to tell it where to go. 
 
 After that you will send a direct request to that IP address through your ISP and it will be delivered through what we call the Internet Backbone.
-The internet Backbone, is literally the infrastructure that the internet is built on. You can head over to [Submarine Cablemap](https://www.submarinecablemap.com/) to see
-how the wires are laid out all over the world of the internet.
+The internet Backbone, is literally the infrastructure that the internet is built on. It is tons of wires laid out under the ocean all over the world.
+
+![Screenshot 2022-06-22 210741](https://user-images.githubusercontent.com/67701001/175117114-54e7cc0a-8013-4d2c-8098-fe06e2e2b809.png)
+
+You can head over to [Submarine Cablemap](https://www.submarinecablemap.com/) to explore some more.
 
 After all of this your computer now knows where the server is located of the information you are trying to request. The server send back all the relevant files
 that you need to view the Google home page on your computer.
