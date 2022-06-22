@@ -1,7 +1,7 @@
 # How does the internet work?
 ## What is the Internet?
 
-The internet is not an imaginary cloud floating above us that is invicible.
+The internet is not an imaginary cloud floating above us that is invincible.
 At it’s simplest form, the internet is a long wire which connects multiple computers to one another.
 Certain computers need to be connected 24 hours a day, these devices are called servers. The devices 
 that you and I use to connect to these so called servers are known as clients.
@@ -29,3 +29,27 @@ After all of this your computer now knows where the server is located of the inf
 that you need to view the Google home page on your computer.
 
 You can go to your browser and type in the IP address for Google, 216.58.210.46, and it’ll bring up the google home page. Pretty neat isn’t it?
+
+## How do Websites Work?
+
+What does HTML, CSS and JavaScript do?
+
+To access a website the first step is to get a browser, i.e. Chrome, Firefox, Edge etc.
+
+Each website mainly consists out of these three files, HTML, CSS and JavaScript. There are tons of other types of files, but for know we
+will focus on these ones.
+
+Each file serves a specific purpose.
+HTML:
+* Responsible for the structure of the website.
+* The frame of your “house”.  
+
+
+
+CSS:
+* This file contains the style of the website.
+* What your house looks like in terms of paint color, decorations etc.
+
+JavaScript:
+* This is where the websites get’s told what to do and how to do it.
+* For example, how to flush a toilet or turn on the light sin your house.
