@@ -39,15 +39,16 @@ What does HTML, CSS and JavaScript do?
 
 To access a website the first step is to get a browser, i.e. Chrome, Firefox, Edge etc.
 
-Each website mainly consists out of these three files, HTML, CSS and JavaScript. There are tons of other types of files, but for know we
+Each website mainly consists of these three files, HTML, CSS and JavaScript. There are tons of other types of files, but for know we
 will focus on these ones.
 
+![Screenshot 2022-06-22 211312](https://user-images.githubusercontent.com/67701001/175118079-b429b052-a8a2-4ee7-b25c-9d209a227fb5.png)
+
 Each file serves a specific purpose.
+
 HTML:
 * Responsible for the structure of the website.
 * The frame of your “house”.  
-
-
 
 CSS:
 * This file contains the style of the website.
