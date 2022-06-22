@@ -22,7 +22,7 @@ every computer. The IP address is essentially like the address of your mailbox. 
 computer to tell it where to go. 
 
 After that you will send a direct request to that IP address through your ISP and it will be delivered through what we call the Internet Backbone.
-The internet Backbone, is literally the infrastructure that the internet is built on. You can head over to <a>Submarine Cablemap</a> to see
+The internet Backbone, is literally the infrastructure that the internet is built on. You can head over to [Submarine Cablemap](https://www.submarinecablemap.com/) to see
 how the wires are laid out all over the world of the internet.
 
 After all of this your computer now knows where the server is located of the information you are trying to request. The server send back all the relevant files
