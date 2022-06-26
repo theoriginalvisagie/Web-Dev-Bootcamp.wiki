@@ -2,5 +2,13 @@
 
 A guide to help you learn the fundamentals to becoming a web developer.
 
+## Tools You'll need.
+* Browser:
+  * [Chrome](https://www.google.com/chrome/)
+  * [Firefox](https://www.mozilla.org/en-US/firefox/new/)
+* IDE:
+  * [Visual Studio Code](https://code.visualstudio.com/download)
+  * [Atom](https://atom.io/)
+
 ## Section 1: The Internet
 Basic knowledge of the internet. 
