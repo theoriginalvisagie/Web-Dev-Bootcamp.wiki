@@ -6,7 +6,7 @@ A guide to help you learn the fundamentals to becoming a web developer.
 * Browser:
   * [Chrome](https://www.google.com/chrome/)
   * [Firefox](https://www.mozilla.org/en-US/firefox/new/)
-* IDE:
+* Code Editor:
   * [Visual Studio Code](https://code.visualstudio.com/download)
   * [Atom](https://atom.io/)
 
