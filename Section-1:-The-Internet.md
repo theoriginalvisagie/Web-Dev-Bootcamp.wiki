@@ -56,4 +56,4 @@ CSS:
 
 JavaScript:
 * This is where the websites get’s told what to do and how to do it.
-* For example, how to flush a toilet or turn on the light sin your house.
+* For example, how to flush a toilet or turn on the lights in your house.
