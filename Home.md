@@ -12,9 +12,14 @@ A guide to help you learn the fundamentals to becoming a web developer.
   * [CodePen](https://codepen.io/pen/)
 
 * Documentation
-  * [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
-  * [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
-  * [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+  * MDN:
+    * [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
+    * [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+    * [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+  * W3Schools
+    * [W3Schools](https://www.w3schools.com/)
+  * DevDocs
+    * [DevDocs.io](https://devdocs.io/)
 
 ## Section 1: The Internet
 Basic knowledge of the internet. 
