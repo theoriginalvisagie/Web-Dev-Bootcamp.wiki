@@ -1,7 +1,7 @@
 # How does the internet work?
 ## What is the Internet?
 
-The internet is not an imaginary cloud floating above us that is invincible.
+The internet is not a cloud floating above us that is invincible.
 At it’s simplest form, the internet is a long wire which connects multiple computers to one another.
 Certain computers need to be connected 24 hours a day, these devices are called servers. The devices 
 that you and I use to connect to these so called servers are known as clients.
@@ -13,12 +13,12 @@ Just thinking about the vast scale of all the information contained in our libra
 Surely it has to be super slow if you search for something and the librarian has to go through tons of information to get you 
 what you want.
 
-What actually happens behind the scenes. When you search for something, your bowser will send a message to your Internet
+What actually happens behind the scenes is when you search for something, your bowser will send a message to your Internet
 Service Provider (ISP) and your ISP will then relay that to a DNS, or Domain Name Server.
 
-Now a DNS is essential a very efficient phonebook. The DNS will lookup in it’s database what the IP address is to the computer 
-that you are searching for, i.e. www.google.com (216.58.210.46). Every computer that is connect to the internet has an IP address, which is unique to 
-every computer. The IP address is essentially like the address of your mailbox. Once the DNS finds that IP address it sends it back to your
+Now a DNS is essentially a very efficient phonebook. The DNS will lookup in it’s database what the IP address is to the computer 
+that you are searching for, i.e. www.google.com (216.58.210.46). Every computer that is connected to the internet has an IP address, which is unique to 
+that computer. The IP address is like the address of your mailbox. Once the DNS finds that IP address it sends it back to your
 computer to tell it where to go. 
 
 After that you will send a direct request to that IP address through your ISP and it will be delivered through what we call the Internet Backbone.
@@ -28,7 +28,7 @@ The internet Backbone, is literally the infrastructure that the internet is buil
 
 You can head over to [Submarine Cablemap](https://www.submarinecablemap.com/) to explore some more.
 
-After all of this your computer now knows where the server is located of the information you are trying to request. The server send back all the relevant files
+After all of this your computer now knows where the server is located to fetch the information you are trying to access. The server sends back all the relevant files
 that you need to view the Google home page on your computer.
 
 You can go to your browser and type in the IP address for Google, 216.58.210.46, and it’ll bring up the google home page. Pretty neat isn’t it?
