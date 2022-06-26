@@ -11,6 +11,11 @@ A guide to help you learn the fundamentals to becoming a web developer.
   * [Atom](https://atom.io/)
   * [CodePen](https://codepen.io/pen/)
 
+* Documentation
+  * [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
+  * [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+  * [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
 ## Section 1: The Internet
 Basic knowledge of the internet. 
 
