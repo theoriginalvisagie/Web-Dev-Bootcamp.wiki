@@ -29,3 +29,7 @@ We will need a heading tags, a horizontal rule and a paragraph tag. In [CodePen]
 <h2>From Wikipedia, the free encyclopedia</h2>
 <p>The Boeing Company is an American multinational corporation that designs, manufactures, and sells airplanes, rotorcraft, rockets, satellites, telecommunications equipment, and missiles worldwide.</p>
 ```
+
+This is what should pop up:
+![Screenshot 2022-06-27 193129](https://user-images.githubusercontent.com/67701001/176000792-f9defafc-1c5c-419b-9d48-206c935e68d7.png)
+
