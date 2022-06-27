@@ -19,3 +19,13 @@ HTML stands for HyperText Markup Language. You can use HTML to specify what need
 
 Here is something to try, head over to your favorite Wikipedia page, I am goin to use [Boeing's](https://en.wikipedia.org/wiki/Boeing) page. We are going to try and replicate the following:
 ![Screenshot 2022-06-27 192521](https://user-images.githubusercontent.com/67701001/175999722-9db62b0b-cbf4-412e-801d-7528027ff5a5.png)
+
+As you can see we have a heading, a horizontal line, a sub heading and a sentance.
+We will need a heading tags, a horizontal rule and a paragraph tag. In [CodePen](https://codepen.io/pen/) you can type the following:
+
+```
+<h1>Boeing</h1>
+<hr>
+<h2>From Wikipedia, the free encyclopedia</h2>
+<p></p>
+```
