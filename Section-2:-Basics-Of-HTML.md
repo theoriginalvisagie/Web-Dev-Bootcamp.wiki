@@ -33,3 +33,7 @@ We will need a heading tags, a horizontal rule and a paragraph tag. In [CodePen]
 This is what should pop up:
 ![Screenshot 2022-06-27 193129](https://user-images.githubusercontent.com/67701001/176000792-f9defafc-1c5c-419b-9d48-206c935e68d7.png)
 
+Pretty neat hey!?
+
+You will notice that each HTML element, as we call them, start with a "<" and end with a ">". Some elements need to be open and closed, while others don't have to, i.e. a heading needs to be told where to start and where to stop, that is why we have the opening tag: <h1> and then the text and after the closing tag </h1>. We'll jump into this in more detail a bit later. For now play around with the HTML tags and see what happens.
+
