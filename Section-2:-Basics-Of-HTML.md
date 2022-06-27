@@ -27,5 +27,5 @@ We will need a heading tags, a horizontal rule and a paragraph tag. In [CodePen]
 <h1>Boeing</h1>
 <hr>
 <h2>From Wikipedia, the free encyclopedia</h2>
-<p></p>
+<p>The Boeing Company is an American multinational corporation that designs, manufactures, and sells airplanes, rotorcraft, rockets, satellites, telecommunications equipment, and missiles worldwide.</p>
 ```
