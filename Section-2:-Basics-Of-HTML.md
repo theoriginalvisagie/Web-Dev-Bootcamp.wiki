@@ -16,3 +16,6 @@ The following will be generated in your browser:
 ![Screenshot 2022-06-26 184549](https://user-images.githubusercontent.com/67701001/175824922-b8a3b099-e033-4907-be2f-58da3b0c5070.png)
 
 HTML stands for HyperText Markup Language. You can use HTML to specify what needs to be your website. A great place to play around is [CodePen](https://codepen.io/pen/). This is what we call an online editor. You can try a whole bunch of different things here without having to signup or use valuable hard drive space on your computer.
+
+Here is something to try, head over to your favorite Wikipedia page, I am goin to use [Boeing's](https://en.wikipedia.org/wiki/Boeing) page. We are going to try and replicate the following:
+![Screenshot 2022-06-27 192521](https://user-images.githubusercontent.com/67701001/175999722-9db62b0b-cbf4-412e-801d-7528027ff5a5.png)
