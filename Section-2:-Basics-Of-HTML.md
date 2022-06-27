@@ -35,5 +35,5 @@ This is what should pop up:
 
 Pretty neat hey!?
 
-You will notice that each HTML element, as we call them, start with a "<" and end with a ">". Some elements need to be open and closed, while others don't have to, i.e. a heading needs to be told where to start and where to stop, that is why we have the opening tag: <h1> and then the text and after the closing tag </h1>. We'll jump into this in more detail a bit later. For now play around with the HTML tags and see what happens.
+You will notice that each HTML element, as we call them, start with a "<" and end with a ">". Some elements need to be open and closed, while others don't have to, i.e. a heading needs to be told where to start and where to stop, that is why we have the opening tag: ```<h1>``` and then the text, and after the closing tag ```</h1>```. We'll jump into this in more detail a bit later. For now play around with the HTML tags and see what happens.
 
