@@ -22,7 +22,7 @@ A guide to help you learn the fundamentals to becoming a web developer.
     * [DevDocs.io](https://devdocs.io/)
 
 ## Section 1: The Internet
-Basic knowledge of the internet. 
+Basic knowledge of [the internet](https://github.com/theoriginalvisagie/Web-Dev-Bootcamp/wiki/Section-1:-The-Internet). 
 
 ## Section 2: Basics Of HTML
 Here we are going to jump into the basics to get you started on your programming journey.
