@@ -26,3 +26,6 @@ Basic knowledge of [the internet](https://github.com/theoriginalvisagie/Web-Dev-
 
 ## Section 2: Basics Of HTML
 Here we are going to jump into the basics to get you [started](https://github.com/theoriginalvisagie/Web-Dev-Bootcamp/wiki/Section-2:-Basics-Of-HTML) on your programming journey.
+
+## Section 9: Basics Of JavaScript
+Diving into the language that powers the Web, [JavaScript]
