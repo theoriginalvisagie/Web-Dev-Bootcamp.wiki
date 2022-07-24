@@ -33,7 +33,7 @@ Open up a new tab in your browser and hit the f12 key to bring up the Developer 
 
 The console allows us to write JS code straight into the browser, however it does not save what you have written to a file.
 
-GO ahead and type in the following line of code:
+Go ahead and type in the following line of code:
 ```
 alert("Hello World!");
 ```
