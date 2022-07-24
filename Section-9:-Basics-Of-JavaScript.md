@@ -39,8 +39,8 @@ alert("Hello World!");
 ```
 
 It should look like this:
-![Screenshot 2022-07-24 113807](https://user-images.githubusercontent.com/67701001/180641301-5d58e698-f9cf-42d4-9999-797fcd7419e1.png)
 
+![Screenshot 2022-07-24 113807](https://user-images.githubusercontent.com/67701001/180641301-5d58e698-f9cf-42d4-9999-797fcd7419e1.png)
 
 After you have written the line of code, hit the enter button and you should see an alert pop up on your browser.
 
