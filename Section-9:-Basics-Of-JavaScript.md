@@ -27,4 +27,23 @@ Now Java and JavaScript has little to nothing in common, the Only reason is, bec
 A great thing about JavaScript is it is supported by all the major browsers out there today.
 ![Screenshot 2022-07-24 113307](https://user-images.githubusercontent.com/67701001/180641077-d3e82525-8055-4628-9dd8-7f38417f26f2.png)
 
+## Adding Behavior To Websites
+
+Open up a new tab in your browser and hit the f12 key to bring up the Developer Console.
+
+The console allows us to write JS code straight into the browser, however it does not save what you have written to a file.
+
+GO ahead and type in the following line of code:
+```
+alert("Hello World!");
+```
+
+It should look like this:
+![Screenshot 2022-07-24 113807](https://user-images.githubusercontent.com/67701001/180641301-5d58e698-f9cf-42d4-9999-797fcd7419e1.png)
+
+
+After you have written the line of code, hit the enter button and you should see an alert pop up on your browser.
+
+![Screenshot 2022-07-24 113923](https://user-images.githubusercontent.com/67701001/180641303-b90d7a1d-90cf-49bd-a58c-573ae575159f.png)
+
 
