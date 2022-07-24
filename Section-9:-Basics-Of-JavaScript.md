@@ -1,3 +1,20 @@
 # Introduction to JavaScript
 
+## A short history.
 The main focus of JavaScript is to have the web be a bit more dynamic. JavaScript was developed by a guy called [Brendan Eich](https://en.wikipedia.org/wiki/Brendan_Eich) and he only did it in a whopping 10 days!!!
+
+JavaScript is such an integral part of web browsing that it is hard to imagine a world without it. Just to see how much of an influence JavaScript has on the web is to turn it off in your browser.
+
+Over the years, a whole array of JavaScript Versions came along, it cause a whole lot of confusion and then eventually along can the Europeans decided to standardize the language and thus [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript) is born. ECMA stands for European Computer Manufacturers Association.
+
+## Why is it called JavaScript.
+
+Just as you have in movies/plays, the script tells the actors what to do, JavaScript in our case is the Script of our "movie" and our browsers are the "actors/actresses". 
+
+For example if you have a script as below:
+```
+(After Gwyneth appears on stage for one second Brad appears.)
+Gwyneth: "Hello."
+(Delay 1s)
+Brad: "Hello."
+```
