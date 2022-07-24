@@ -16,5 +16,8 @@ For example if you have a script as below:
 (After Gwyneth appears on stage for one second Brad appears.)
 Gwyneth: "Hello."
 (Delay 1s)
-Brad: "Hello."
+Brad: "World."
 ```
+
+This basically says that After Gwyneth is on stage, Brad should wait for one second and then enter onto stage.
+After they are both there Gwyneth greets Brad, but Brad has to wait one second before he can great back.
