@@ -21,3 +21,5 @@ Brad: "World."
 
 This basically says that After Gwyneth is on stage, Brad should wait for one second and then enter onto stage.
 After they are both there Gwyneth greets Brad, but Brad has to wait one second before he can great back.
+
+Now Java and JavaScript has little to nothing in common, the Only reason is, because the word "Java" was a hot trending topic in the 90's
